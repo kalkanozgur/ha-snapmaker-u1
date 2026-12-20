@@ -1,0 +1,12 @@
+{
+  "domain": "snapmaker_u1",
+  "name": "Snapmaker U1 camera",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["camera"],
+  "documentation": "https://github.com/OWNER/snapmaker-u1",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

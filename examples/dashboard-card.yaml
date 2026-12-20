@@ -1,0 +1,74 @@
+# Snapmaker U1 dashboard card (built-in cards only, no HACS).
+# Paste: Dashboard > Edit > Add card > Manual. Emergency stop deliberately left out (cuts all power).
+type: vertical-stack
+cards:
+  - type: picture-entity
+    entity: camera.3d_snapmaker_u1_webcam
+    name: Snapmaker U1
+    camera_view: auto # snapshot every ~10 s; live stream would load the Pi (1 GB RAM)
+    show_state: false
+  - type: entities
+    state_color: true
+    entities:
+      - entity: sensor.3d_snapmaker_u1_current_print_state
+        name: Durum
+      - entity: sensor.3d_snapmaker_u1_filename
+        name: Dosya
+      - entity: sensor.3d_snapmaker_u1_progress
+        name: İlerleme
+      - entity: sensor.3d_snapmaker_u1_current_layer
+        name: Katman
+      - entity: sensor.3d_snapmaker_u1_total_layer
+        name: Toplam katman
+      - entity: sensor.3d_snapmaker_u1_print_time_left
+        name: Kalan süre
+      - entity: sensor.3d_snapmaker_u1_print_eta
+        name: Bitiş
+      - type: buttons
+        entities:
+          - entity: button.3d_snapmaker_u1_pause_print
+            name: Duraklat
+            icon: mdi:pause
+            tap_action:
+              action: perform-action
+              perform_action: button.press
+              target:
+                entity_id: button.3d_snapmaker_u1_pause_print
+              confirmation:
+                text: U1 baskısı duraklatılsın mı?
+          - entity: button.3d_snapmaker_u1_resume_print
+            name: Devam
+            icon: mdi:play
+            tap_action:
+              action: perform-action
+              perform_action: button.press
+              target:
+                entity_id: button.3d_snapmaker_u1_resume_print
+              confirmation:
+                text: U1 baskısı devam etsin mi?
+          - entity: button.3d_snapmaker_u1_cancel_print
+            name: İptal
+            icon: mdi:stop
+            tap_action:
+              action: perform-action
+              perform_action: button.press
+              target:
+                entity_id: button.3d_snapmaker_u1_cancel_print
+              confirmation:
+                text: U1 baskısı İPTAL edilsin mi? Geri alınamaz.
+  - type: glance
+    title: Sıcaklıklar
+    columns: 3
+    entities:
+      - entity: sensor.3d_snapmaker_u1_bed_temperature
+        name: Tabla
+      - entity: sensor.3d_snapmaker_u1_cavity_temp
+        name: Kabin
+      - entity: sensor.3d_snapmaker_u1_extruder_temperature
+        name: E0
+      - entity: sensor.3d_snapmaker_u1_extruder1_temperature
+        name: E1
+      - entity: sensor.3d_snapmaker_u1_extruder2_temperature
+        name: E2
+      - entity: sensor.3d_snapmaker_u1_extruder3_temperature
+        name: E3
