@@ -6,7 +6,7 @@ Rol: senior yazılımcı (Python, Home Assistant).
 ## Proje özel
 - Kaynak bilgi: `E:\Documents\Projects\rd\xanpi` (stok U1 kamera bulgusu, `software/scripts/u1-cam-keepalive.py`, dashboard kartı). Yeniden araştırma yapma; oradan kopyala.
 - Moonraker durum/sıcaklık/butonları Moonraker HA entegrasyonundan gelir (marcolivierarsenault/moonraker-home-assistant). Bu entegrasyon onları yeniden yazmaz.
-- Gerçek yazıcı (192.168.1.178) ve Pi (192.168.1.176) ile test yok. Canlı test kullanıcı onayıyla, baskı yokken.
+- Gerçek yazıcı (LAN IP) ve Pi (LAN IP) ile test yok. Canlı test kullanıcı onayıyla, baskı yokken.
 - Emergency stop (acil durdurma) eklenmez.
 
 ## Python / Home Assistant

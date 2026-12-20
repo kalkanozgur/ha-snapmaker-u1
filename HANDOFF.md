@@ -24,7 +24,7 @@ Entegrasyon iskeleti ve birim testleri hazır (7/7). Canlı test yok.
 3. Yayın kararı (GitHub public repo)
 
 ## Dokunma
-- Gerçek yazıcı (192.168.1.178) ve Pi (192.168.1.176): istek yok
+- Gerçek yazıcı (LAN IP) ve Pi (LAN IP): istek yok
 - xanpi projesi: değiştirme
 
 ## Kritik dosyalar

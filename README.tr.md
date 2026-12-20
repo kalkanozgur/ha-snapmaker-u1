@@ -28,7 +28,7 @@ snapmaker-u1/
 ```
 
 ## Hızlı başlangıç
-1. `custom_components/snapmaker_u1` klasörünü `<config>/custom_components/` içine kopyalayın. HACS gerekmez.
+1. HACS: `https://github.com/kalkanozgur/ha-snapmaker-u1` adresini özel depo (tür: Integration) olarak ekleyin ya da `custom_components/snapmaker_u1` klasörünü elle `<config>/custom_components/` içine kopyalayın.
 2. Home Assistant'ı yeniden başlatın. Baskı yokken veya güvenli olduğunu doğruladıktan sonra yapın.
 3. Ayarlar > Cihazlar ve hizmetler > Entegrasyon ekle > Snapmaker U1. Adresi girin.
 4. Testler: `python -m unittest discover -s tests -v`

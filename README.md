@@ -28,7 +28,7 @@ snapmaker-u1/
 ```
 
 ## Quick start
-1. Copy `custom_components/snapmaker_u1` to `<config>/custom_components/`. HACS is not required.
+1. HACS: add `https://github.com/kalkanozgur/ha-snapmaker-u1` as a custom repository (type: Integration), or copy `custom_components/snapmaker_u1` to `<config>/custom_components/` by hand.
 2. Restart Home Assistant. Only restart when no print is running or after you have confirmed it is safe.
 3. Settings > Devices & services > Add integration > Snapmaker U1. Enter the host.
 4. Tests: `python -m unittest discover -s tests -v`
